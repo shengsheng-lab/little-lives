@@ -1,0 +1,4 @@
+Fontsource artifact: fontsource-noto-serif-jp-5.3.1.tgz
+Archive SHA-256: c2a7ddc32a0541441b7b57db2d56e6dc5c3516dfed0825fd9b2065294c55b0df
+Files: unmodified regular WOFF2 subsets from package/400.css, with its original unicode ranges.
+https://github.com/notofonts/noto-cjk

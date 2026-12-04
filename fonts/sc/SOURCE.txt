@@ -1,0 +1,4 @@
+Fontsource artifact: fontsource-noto-serif-sc-5.2.9.tgz
+Archive SHA-256: 1fb8875f3d5131bfeccd26678da235f411b187c2d8276836d63e4cfa905f6e54
+Files: unmodified regular WOFF2 subsets from package/400.css, with its original unicode ranges.
+https://github.com/notofonts/noto-cjk
